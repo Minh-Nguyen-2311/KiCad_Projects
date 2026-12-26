@@ -1,0 +1,22 @@
+Ref,Val,Package,Mid X,Mid Y,Rotation,Layer
+C2,100uF,C_0805_2012Metric,142,-97.5,90,top
+C3,10pF,C_0805_2012Metric,139.5,-81.95,90,top
+C4,10pF,C_0805_2012Metric,131.5,-81.95,90,top
+C5,20pF,C_0805_2012Metric,139.5,-87.5,90,top
+C6,20pF,C_0805_2012Metric,131.5,-87.45,90,top
+C7,1uF,C_0805_2012Metric,101.5,-87.5,90,top
+C8,100nF,C_0805_2012Metric,104.5,-87.5,90,top
+C9,10nF,C_0805_2012Metric,112,-87.5,90,top
+C10,1uF,C_0805_2012Metric,115,-87.5,90,top
+J1,USB_B_Micro,USB_Micro-B_Molex_47346-0001,144.5,-88,90,top
+J4,Conn_01x04,PinHeader_1x04_P2.54mm_Vertical,132,-77.5,90,top
+J5,Conn_02x10_Top_Bottom,PinHeader_2x10_P2.54mm_Vertical,102.5,-80.04,90,top
+J6,Conn_02x10_Top_Bottom,PinHeader_2x10_P2.54mm_Vertical,102.5,-97.5,90,top
+R1,1.5k,R_0805_2012Metric,146.5,-80.5,0,top
+R2,10K,R_0805_2012Metric,129,-97.5,90,top
+R4,10K,R_0805_2012Metric,128,-83,0,top
+SW1,SW_Push,SW_PUSH_6mm,132.25,-92.75,0,top
+U1,STM32F103C8Tx,LQFP-48_7x7mm_P0.5mm,122,-87.5,0,top
+U2,LD3985M33R_SOT23,SOT-23-5,108.5,-87.5,0,top
+Y1,32.768kHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,135.5,-82,0,top
+Y2,8MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,135.5,-87.5,0,top
